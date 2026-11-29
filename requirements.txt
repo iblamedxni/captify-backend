@@ -1,0 +1,6 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+groq>=0.10,<1
+supabase>=2.10,<3
+python-multipart>=0.0.9,<1
+PyJWT[crypto]>=2.8,<3
